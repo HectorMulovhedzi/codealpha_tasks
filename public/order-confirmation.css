@@ -1,0 +1,275 @@
+
+/* ========================================
+   SCHOLARNEST - MY ORDERS
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f6f1;
+    color: #111;
+}
+
+/* HEADER */
+
+.header {
+    background: #111;
+    padding: 22px 8%;
+}
+
+.header h1 {
+    color: white;
+    font-size: 26px;
+}
+
+.header span {
+    color: #c9a44c;
+}
+
+/* MAIN CONTAINER */
+
+.confirmation-container {
+    width: 92%;
+    max-width: 950px;
+    margin: 40px auto;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+h2 {
+    margin-bottom: 12px;
+    font-size: 28px;
+}
+
+.message {
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* LOADING AND ERROR */
+
+#loadingMessage,
+#errorMessage {
+    text-align: center;
+    margin: 25px 0;
+    line-height: 1.6;
+}
+
+#errorMessage {
+    color: #b42318;
+}
+
+/* ORDER CARD */
+
+.order-card {
+    background: #faf9f6;
+    border: 1px solid #e5dfd1;
+    border-left: 5px solid #c9a44c;
+    border-radius: 9px;
+    padding: 25px;
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+/* ORDER HEADER */
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #ddd;
+}
+
+.order-header h3 {
+    font-size: 17px;
+    overflow-wrap: anywhere;
+}
+
+.order-header p {
+    color: #777;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.order-status {
+    background: #fff0c9;
+    color: #795b14;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* CUSTOMER DETAILS */
+
+.order-customer {
+    padding: 18px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.order-customer p {
+    margin: 8px 0;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+/* BOOKS */
+
+.order-card h4 {
+    margin: 20px 0 12px;
+}
+
+.order-books {
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.book-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 12px 0;
+    line-height: 1.5;
+}
+
+.book-item span {
+    overflow-wrap: anywhere;
+}
+
+.book-item strong {
+    white-space: nowrap;
+}
+
+/* ORDER TOTALS */
+
+.order-totals {
+    margin-top: 18px;
+}
+
+.order-totals p {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 12px 0;
+}
+
+.order-total {
+    border-top: 1px solid #ddd;
+    padding-top: 15px;
+    font-size: 19px;
+    color: #a47d27;
+}
+
+/* EMPTY ORDERS */
+
+.empty-orders {
+    text-align: center;
+    padding: 35px 15px;
+    background: #faf9f6;
+    border-radius: 8px;
+}
+
+.empty-orders h2 {
+    margin-bottom: 12px;
+}
+
+.empty-orders p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.empty-orders a {
+    color: #a47d27;
+    font-weight: bold;
+}
+
+/* PAGE BUTTONS */
+
+.page-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.continue-button,
+.back-button {
+    display: inline-block;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.continue-button {
+    background: #c9a44c;
+    color: #111;
+}
+
+.continue-button:hover {
+    background: #b38e38;
+}
+
+.back-button {
+    background: #111;
+    color: white;
+}
+
+.back-button:hover {
+    background: #333;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .confirmation-container {
+        width: 94%;
+        padding: 20px;
+        margin: 25px auto;
+    }
+
+    .header {
+        padding: 20px 5%;
+    }
+
+    .order-card {
+        padding: 18px;
+    }
+
+    .order-header {
+        flex-direction: column;
+    }
+
+    .book-item {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .order-totals p {
+        font-size: 14px;
+    }
+
+    .page-actions {
+        flex-direction: column;
+    }
+
+    .continue-button,
+    .back-button {
+        text-align: center;
+        width: 100%;
+    }
+}

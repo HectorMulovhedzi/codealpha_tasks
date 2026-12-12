@@ -1,0 +1,368 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ScholarNest | Your Knowledge. Your Future.</title>
+
+    <!-- Connect our CSS file -->
+    <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+
+    <!-- TOP ANNOUNCEMENT BAR -->
+    <div class="top-bar">
+        <p>Welcome to ScholarNest – Your Learning Journey Starts Here!</p>
+        <p>Affordable Books for Every Learner</p>
+    </div>
+
+
+    
+<!-- NAVIGATION BAR -->
+<header>
+    <nav class="navbar">
+
+        <a href="home.html" class="logo">
+            Scholar<span>Nest.</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="home.html" class="active">Home</a></li>
+            <li><a href="books.html">Books</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#featured">Featured</a></li>
+            <li><a href="#about">About Us</a></li>
+        </ul>
+
+        <div class="nav-actions">
+
+            <a href="cart.html" class="cart-link">
+                Cart 🛒
+                <span class="cart-count" id="cartCount">0</span>
+            </a>
+
+            <a href="login.html" class="login-link" id="loginLink">
+                Login
+            </a>
+
+            <a href="register.html" class="register-link" id="registerLink">
+                Register
+            </a>
+
+            <a href="order-confirmation.html"
+               class="order-confirmation-link"
+               id="myOrdersLink">
+                My Order
+            </a>
+
+            <button type="button"
+                    id="logoutButton"
+                    class="logout-button">
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+</header>
+
+
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="hero-label">WELCOME TO SCHOLARNEST</span> 
+                <h1>
+                    Every Great
+                    <span>Future</span>
+                    Begins With a Book.
+                </h1>
+
+                <p>
+                    Discover textbooks, study guides, revision materials
+                    and inspiring stories. Find the books you need to
+                    learn, grow and achieve your dreams.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="books.html" class="primary-button">
+                        Explore Books →
+                    </a>
+
+                    <a href="#categories" class="secondary-button">
+                        Browse Categories
+                    </a>
+
+                </div>
+
+                <div class="hero-note">
+                    <span>✦</span>
+                    Knowledge is the key to your future.
+                </div>
+
+            </div>
+
+
+            <!-- BOOK DISPLAY -->
+            <div class="hero-books">
+
+                <div class="book book-one">
+                    <span>ScholarNest COLLECTION</span>
+                    <h2>THE POWER OF KNOWLEDGE</h2>
+                    <p>Learn. Grow. Succeed.</p>
+                </div>
+
+                <div class="book book-two">
+                    <span>STUDENT EDITION</span>
+                    <h2>YOUR NEXT CHAPTER</h2>
+                    <p>Start today.</p>
+                </div>
+
+                <div class="book book-three">
+                    <span>STUDY SMART</span>
+                    <h2>BUILD YOUR FUTURE</h2>
+                    <p>Dream big.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- BOOK CATEGORIES -->
+        <section class="categories" id="categories">
+
+            <div class="section-heading">
+                <div>
+                    <span class="small-heading">FIND YOUR INTEREST</span>
+                    <h2>Explore Our Categories</h2>
+                    <p>Find the right books for your learning journey.</p>
+                </div>
+            </div>
+
+
+            <div class="category-container">
+
+                <a href="books.html?category=mathematics" class="category-card">
+                    <span>∑</span>
+                    <h3>Mathematics</h3>
+                    <p>Textbooks and study guides</p>
+                </a>
+
+                <a href="books.html?category=science" class="category-card">
+                    <span>H2O</span>
+                    <h3>Science</h3>
+                    <p>Explore the world of science</p>
+                </a>
+
+                <a href="books.html?category=languages" class="category-card">
+                    <span>Aa</span>
+                    <h3>Languages</h3>
+                    <p>Improve your language skills</p>
+                </a>
+
+                <a href="books.html?category=exam-prep" class="category-card">
+                    <span>🧬</span>
+                    <h3>Life Sciences</h3>
+                    <p>Explore life, from cell to ecosystems</p>
+                </a>
+
+                <a href="books.html?category=fiction" class="category-card">
+                    <span>📖</span>
+                    <h3>Novels & Fiction</h3>
+                    <p>Discover exciting stories</p>
+                </a>
+
+                <a href="books.html?category=study-guides" class="category-card">
+                    <span>📚</span>
+                    <h3>More Books</h3>
+                    <p>Textbooks and Guides </p>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURED BOOKS -->
+        <section class="featured" id="featured">
+
+            <div class="section-heading">
+                <div>
+                    <span class="small-heading">HANDPICKED FOR YOU</span>
+                    <h2>Featured Books</h2>
+                    <p>Explore some of our popular learning materials.</p>
+                </div>
+
+                <a href="books.html" class="view-all">View All Books →</a>
+            </div>
+
+
+            
+<div class="book-container">
+
+    <!-- BOOK 1: LIFE SCIENCES GRADE 12 -->
+    <article class="book-card">
+
+        <div class="book-cover">
+            <img src="images/LS12.png"
+                 alt="Life Sciences Grade 12 book cover">
+        </div>
+
+        <div class="book-info">
+            <span class="book-category">LIFE SCIENCES</span>
+            <h3>Life Sciences Grade 12 Guide</h3>
+            <p class="book-description">
+                Prepare for your Grade 12 Life Sciences examinations.
+            </p>
+            <p class="price">R180.00</p>
+            <a href="book-details.html?id=18" class="book-button">
+                View Book
+            </a>
+        </div>
+
+    </article>
+
+
+    <!-- BOOK 2: PHYSICAL SCIENCES GRADE 12 -->
+    <article class="book-card">
+
+        <div class="book-cover">
+            <img src="images/ace12.png"
+                 alt="Physical Sciences Grade 12 book cover">
+        </div>
+
+        <div class="book-info">
+            <span class="book-category">PHYSICAL SCIENCES</span>
+            <h3>Physical Sciences Grade 12 Guide</h3>
+            <p class="book-description">
+                Learn and practise important Grade 12 science concepts.
+            </p>
+            <p class="price">R195.00</p>
+            <a href="book-details.html?id=19" class="book-button">
+                View Book
+            </a>
+        </div>
+
+    </article>
+
+
+    <!-- BOOK 3: PHYSICAL SCIENCES GRADE 12 -->
+    <article class="book-card">
+
+        <div class="book-cover">
+            <img src="images/12P.png"
+                 alt="Physical Sciences Grade 12 study book cover">
+        </div>
+
+        <div class="book-info">
+            <span class="book-category">PHYSICAL SCIENCES</span>
+            <h3>Physical Sciences Grade 12 Study Guide</h3>
+            <p class="book-description">
+                Strengthen your understanding of Physical Sciences.
+            </p>
+            <p class="price">R195.00</p>
+            <a href="book-details.html?id=20" class="book-button">
+                View Book
+            </a>
+        </div>
+
+    </article>
+
+
+    <!-- BOOK 4: PHYSICAL SCIENCES GRADE 10 -->
+    <article class="book-card">
+
+        <div class="book-cover">
+            <img src="images/PS grade10.png"
+                 alt="Physical Sciences Grade 10 book cover">
+        </div>
+
+        <div class="book-info">
+            <span class="book-category">PHYSICAL SCIENCES</span>
+            <h3>Physical Sciences Grade 10 Guide</h3>
+            <p class="book-description">
+                Build a strong foundation in Grade 10 Physical Sciences.
+            </p>
+            <p class="price">R160.00</p>
+            <a href="book-details.html?id=21" class="book-button">
+                View Book
+            </a>
+        </div>
+
+    </article>
+
+</div>
+
+
+        </section>
+
+
+        <!-- ABOUT SCHOLARNEST -->
+        <section class="about" id="about">
+
+            <span class="small-heading">OUR PURPOSE</span>
+
+            <h2>Helping Learners Build a Brighter Future</h2>
+
+            <p>
+                At ScholarNest, we believe every learner deserves access
+                to learning materials that support their education.
+                Our goal is to make discovering and purchasing books
+                simple, convenient and affordable.
+            </p>
+
+            <a href="books.html" class="primary-button">
+                Start Exploring →
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-content">
+
+            <div>
+                <h2>Scholar<span>Nest.</span></h2>
+                <p>Your Knowledge. Your Future.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="home.html">Home</a>
+                <a href="books.html">Books</a>
+                <a href="cart.html">Shopping Cart</a>
+            </div>
+
+            <div>
+                <h3>Account</h3>
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2026 ScholarNest. All rights reserved.</p>
+        </div>
+
+    </footer>
+    <script src="home.js"></script>
+    <script src="logout.js"></script>
+
+</body>
+</html>
