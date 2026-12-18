@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UNITE | Notifications</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="notifications.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="main-header">
+        <div class="header-container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">U</span>
+                <span>UNITE</span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="search-results.html">Explore</a>
+                <a href="profile.html">Profile</a>
+                <a href="notifications.html" class="mobile-notification-link">
+    ♢ Notifications
+    <span id="mobileNotificationCount"
+          class="notification-badge"
+          hidden>0</span>
+</a>
+            </nav>
+
+            <button id="logoutBtn" class="logout-btn">Logout</button>
+
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="notifications-container">
+
+        <section class="notifications-header">
+
+            <div>
+                <p class="section-label">STAY CONNECTED</p>
+                <h1>Notifications</h1>
+                <p class="notifications-subtitle">
+                    See what's happening in your UNITE community.
+                </p>
+            </div>
+
+            <button id="markAllReadBtn" class="mark-all-btn">
+                ✓ Mark all as read
+            </button>
+
+        </section>
+
+        <!-- NOTIFICATION SUMMARY -->
+        <section class="notification-summary">
+            <div>
+                <span class="summary-label">Unread notifications</span>
+                <h2 id="unreadCount">0</h2>
+            </div>
+
+            <div class="summary-icon">🔔</div>
+        </section>
+
+        <!-- NOTIFICATION LIST -->
+        <section class="notifications-card">
+
+            <div class="notifications-card-header">
+                <h2>Recent Activity</h2>
+                <span id="notificationTotal">0 notifications</span>
+            </div>
+
+            <div id="notificationsList" class="notifications-list">
+
+                <div class="notifications-loading">
+                    Loading notifications...
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/auth.js"></script>
+    <script src="js/notifications.js"></script>
+
+</body>
+</html>

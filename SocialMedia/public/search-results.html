@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UNITE | Search Results</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="search-results.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            <span class="logo-symbol">U</span>
+            <span>UNITE</span>
+        </a>
+
+        <form id="globalSearchForm" class="search-box">
+            <span>⌕</span>
+            <input
+                type="search"
+                id="globalSearchInput"
+                placeholder="Search people and posts..."
+                minlength="2"
+                maxlength="50"
+                required
+            >
+        </form>
+
+        <nav class="nav-actions">
+            <a href="index.html">Home</a>
+            <a href="profile.html">Profile</a>
+            <button id="logoutLink" class="logout-btn" style="display:none;">
+                Logout
+            </button>
+        </nav>
+
+    </header>
+
+    <main class="search-page">
+
+        <div class="search-heading">
+            <p>UNITE COMMUNITY</p>
+            <h1>Search Results</h1>
+            <h3 id="searchQuery">Searching...</h3>
+        </div>
+
+        <section class="search-section">
+            <h2>People</h2>
+            <div id="peopleResults"></div>
+        </section>
+
+        <section class="search-section">
+            <h2>Posts</h2>
+            <div id="postResults"></div>
+        </section>
+
+    </main>
+
+    <script src="js/auth.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/search-results.js"></script>
+
+</body>
+</html>

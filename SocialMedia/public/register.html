@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account | UNITE</title>
+
+    <link rel="stylesheet" href="register.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="register-page">
+
+    <main class="register-container">
+
+
+        </a>
+
+        <!-- REGISTRATION CARD -->
+        <div class="register-card">
+
+            <div class="register-icon">U</div>
+
+            <p class="register-label">JOIN THE COMMUNITY</p>
+
+            <h1>Create Your Account</h1>
+
+            <p class="register-description">
+                Join UNITE and connect with people who share your interests.
+            </p>
+
+            <form id="registerForm">
+
+                <!-- FULL NAME -->
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="fullname"
+                        name="fullname"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required
+                    >
+                </div>
+
+                <!-- USERNAME -->
+                <div class="form-group">
+                    <label for="username">Username</label>
+
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        placeholder="Choose a username"
+                        autocomplete="username"
+                        required
+                    >
+                </div>
+
+                <!-- EMAIL -->
+                <div class="form-group">
+                    <label for="registerEmail">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="registerEmail"
+                        name="email"
+                        placeholder="Enter your email address"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+                <!-- PASSWORD -->
+                <div class="form-group">
+                    <label for="registerPassword">Password</label>
+
+                    <div class="password-wrapper">
+
+                        <input
+                            type="password"
+                            id="registerPassword"
+                            name="password"
+                            placeholder="Create a password"
+                            autocomplete="new-password"
+                            minlength="8"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            id="toggleRegisterPassword"
+                            class="toggle-password"
+                        >
+                            Show
+                        </button>
+
+                    </div>
+                </div>
+
+                <!-- CONFIRM PASSWORD -->
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+
+                    <div class="password-wrapper">
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            name="confirmPassword"
+                            placeholder="Enter your password again"
+                            autocomplete="new-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            id="toggleConfirmPassword"
+                            class="toggle-password"
+                        >
+                            Show
+                        </button>
+
+                    </div>
+                </div>
+
+                <!-- MESSAGE -->
+                <p id="registerMessage" class="register-message" role="alert"></p>
+
+                <!-- SUBMIT -->
+                <button
+                    type="submit"
+                    id="registerButton"
+                    class="register-submit"
+                >
+                    Create Account
+                </button>
+
+            </form>
+
+            <div class="register-divider">
+                <span>ALREADY A MEMBER?</span>
+            </div>
+
+            <p class="register-switch">
+                Already have an account?
+                <a href="login.html">Login here</a>
+            </p>
+
+        </div>
+
+        <p class="register-footer">
+            © 2026 UNITE. Connect. Share. Belong.
+        </p>
+
+    </main>
+
+    <script src="register.js"></script>
+
+</body>
+</html>

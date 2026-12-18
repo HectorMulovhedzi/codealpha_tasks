@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | UNITE</title>
+
+    <link rel="stylesheet" href="login.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="auth-page">
+
+    <main class="auth-container">
+
+        <!-- BRANDING -->
+       
+
+        <div class="auth-card">
+
+            <div class="auth-icon">U</div>
+
+            <p class="auth-label">WELCOME BACK</p>
+
+            <h1>Login to UNITE</h1>
+
+            <p class="auth-description">
+                Connect with your community and continue your journey.
+            </p>
+
+            <!-- LOGIN FORM -->
+            <form id="loginForm">
+
+                <div class="form-group">
+                    <label for="loginEmail">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="loginEmail"
+                        name="email"
+                        placeholder="Enter your email address"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+
+                    <div class="password-wrapper">
+                        <input
+                            type="password"
+                            id="loginPassword"
+                            name="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            id="togglePassword"
+                            class="toggle-password"
+                        >
+                            Show
+                        </button>
+                    </div>
+                </div>
+
+                <p id="loginMessage" class="auth-message" role="alert"></p>
+
+                <button type="submit" id="loginButton" class="auth-submit">
+                    Login to UNITE
+                </button>
+
+            </form>
+
+            <div class="auth-divider">
+                <span>NEW TO UNITE?</span>
+            </div>
+
+            <p class="auth-switch">
+                Don't have an account?
+                <a href="register.html">Create an account</a>
+            </p>
+
+        </div>
+
+        <p class="auth-footer">
+            © 2026 UNITE. Connect. Share. Belong.
+        </p>
+
+    </main>
+
+    <script src="login.js"></script>
+
+</body>
+</html>

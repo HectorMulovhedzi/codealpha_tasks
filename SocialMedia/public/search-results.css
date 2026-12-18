@@ -1,0 +1,92 @@
+
+.search-page {
+    width: 90%;
+    max-width: 1100px;
+    margin: 45px auto;
+}
+
+.search-heading {
+    margin-bottom: 35px;
+}
+
+.search-heading > p {
+    color: #34D399;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.search-heading h1 {
+    color: #F0FDF4;
+    font-size: 32px;
+}
+
+.search-heading h3 {
+    color: #9CB8AA;
+    font-weight: 400;
+}
+
+.search-section {
+    background: #0D251D;
+    border: 1px solid #234737;
+    border-radius: 14px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.search-section h2 {
+    color: #34D399;
+    margin-bottom: 20px;
+}
+
+.search-user-card,
+.search-post-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    background: #102C22;
+    border: 1px solid #234737;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 12px;
+    color: #F0FDF4;
+}
+
+.search-user-avatar {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.search-user-details h4 {
+    margin: 0 0 5px;
+    color: #F0FDF4;
+}
+
+.search-user-details p {
+    margin: 4px 0;
+    color: #9CB8AA;
+}
+
+.search-post-card {
+    display: block;
+}
+
+.search-post-card p {
+    color: #D1FAE5;
+    line-height: 1.6;
+}
+
+.search-post-image {
+    display: block;
+    max-width: 100%;
+    max-height: 350px;
+    object-fit: contain;
+    border-radius: 10px;
+    margin-top: 12px;
+}
+
+.search-empty {
+    color: #9CB8AA;
+    padding: 12px 0;
+}

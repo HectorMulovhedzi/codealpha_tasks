@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile | UNITE</title>
+
+    <link rel="stylesheet" href="profile.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="profile-page">
+
+    <!-- NAVIGATION -->
+    <header class="profile-navbar">
+
+        <a href="index.html" class="profile-brand">
+            <span class="logo-symbol">U</span>
+            <span>UNITE</span>
+        </a>
+
+        <nav class="profile-nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#postsContainer">Explore</a>
+            <a href="profile.html" class="active">Profile</a>
+          
+        </nav>
+
+        <a href="index.html" class="back-home">← Home</a>
+
+    </header>
+
+    <!-- MAIN PROFILE -->
+    <main class="profile-main">
+
+        <!-- PROFILE HEADER -->
+        <section class="profile-header">
+
+            <div class="profile-cover"></div>
+
+            <div class="profile-information">
+
+                <div class="profile-picture-container">
+
+                    <img
+                        src="https://placehold.co/160x160/102C22/34D399?text=U"
+                        alt="Profile picture"
+                        id="profilePicture"
+                        class="profile-picture"
+                    >
+
+                </div>
+
+                <div class="profile-details">
+
+                    <div class="profile-name-row">
+
+                        <div>
+                            <h1 id="profileFullname">Loading profile...</h1>
+                            <p id="profileUsername">@username</p>
+                        </div>
+
+                        <button id="editProfileButton" class="edit-profile-button">
+                            Edit Profile
+                        </button>
+
+                    </div>
+
+                    <p id="profileBio" class="profile-bio">
+                        Welcome to my UNITE profile!
+                    </p>
+
+                    <p id="profileJoined" class="profile-joined"></p>
+
+                    <!-- STATISTICS -->
+                    <div class="profile-stats">
+
+                        <div class="stat-item">
+                            <strong id="postsCount">0</strong>
+                            <span>Posts</span>
+                        </div>
+
+                        <div class="stat-item">
+                            <strong id="followersCount">0</strong>
+                            <span>Followers</span>
+                        </div>
+
+                        <div class="stat-item">
+                            <strong id="followingCount">0</strong>
+                            <span>Following</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- POSTS SECTION -->
+        <section class="profile-posts-section">
+
+            <div class="profile-section-heading">
+                <h2>My Posts</h2>
+                <p>Your shared moments and updates.</p>
+            </div>
+
+            <div id="profilePosts" class="profile-posts-grid">
+
+                <p class="loading-posts">Loading your posts...</p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- EDIT PROFILE MODAL -->
+    <div id="editProfileModal" class="modal-overlay">
+
+        <div class="edit-profile-modal">
+
+            <div class="modal-heading">
+                <div>
+                    <p class="modal-label">YOUR ACCOUNT</p>
+                    <h2>Edit Profile</h2>
+                </div>
+
+                <button id="closeEditModal" class="close-modal">
+                    &times;
+                </button>
+            </div>
+
+            <form id="editProfileForm">
+
+                <!-- PROFILE IMAGE -->
+                <div class="image-upload-area">
+
+                    <img
+                        id="imagePreview"
+                        src="https://placehold.co/100x100/102C22/34D399?text=U"
+                        alt="Profile image preview"
+                    >
+
+                    <div class="image-upload-controls">
+                        <label for="profileImageInput" class="upload-image-button">
+                            Change Picture
+                        </label>
+
+                        <input
+                            type="file"
+                            id="profileImageInput"
+                            accept="image/png,image/jpeg,image/webp,image/gif"
+                            hidden
+                        >
+
+                        <small>JPG, PNG, WEBP or GIF. Maximum 2 MB.</small>
+                    </div>
+
+                </div>
+
+                <!-- FULL NAME -->
+                <div class="profile-form-group">
+                    <label for="editFullname">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="editFullname"
+                        maxlength="100"
+                        required
+                    >
+                </div>
+
+                <!-- USERNAME -->
+                <div class="profile-form-group">
+                    <label for="editUsername">Username</label>
+
+                    <input
+                        type="text"
+                        id="editUsername"
+                        maxlength="30"
+                        required
+                    >
+                </div>
+
+                <!-- BIO -->
+                <div class="profile-form-group">
+                    <label for="editBio">Biography</label>
+
+                    <textarea
+                        id="editBio"
+                        rows="4"
+                        maxlength="250"
+                        placeholder="Tell people something about yourself..."
+                    ></textarea>
+
+                    <small>Maximum 250 characters.</small>
+                </div>
+
+                <p id="profileMessage" class="profile-message" role="alert"></p>
+
+                <div class="modal-actions">
+
+                    <button
+                        type="button"
+                        id="cancelEdit"
+                        class="cancel-button"
+                    >
+                        Cancel
+                    </button>
+
+                    <button
+                        type="submit"
+                        id="saveProfileButton"
+                        class="save-profile-button"
+                    >
+                        Save Changes
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="js/profile.js"></script>
+
+</body>
+</html>

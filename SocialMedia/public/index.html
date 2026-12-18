@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UNITE | Connect. Share. Belong.</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            <span class="logo-symbol">U</span>
+            <span>UNITE</span>
+        </a>
+
+        <div class="search-box">
+    <span>⌕</span>
+
+    <form id="globalSearchForm">
+        <input
+            type="search"
+            id="globalSearchInput"
+            placeholder="Search people and posts..."
+            minlength="2"
+            maxlength="50"
+            autocomplete="off"
+            required
+        >
+    </form>
+</div>
+
+       
+<nav class="nav-actions">
+    <a href="index.html" class="active">Home</a>
+    <a href="#explore">Explore</a>
+    <a href="#community">Community</a>
+    <a href="profile.html">Profile</a>
+   <a href="messages.html">
+    Messages
+    <span id="navMessageCount" class="nav-message-count" hidden>0</span>
+</a>
+    <a href="notifications.html" class="mobile-notification-link">
+    Notifications
+    <span id="mobileNotificationCount"
+          class="notification-badge"
+          hidden>0</span>
+</a>
+
+    <a href="login.html" id="loginLink" style="display: none;">Login</a>
+
+    <a href="register.html" id="registerLink" style="display: none;">Register</a>
+
+    <button id="logoutLink" class="logout-btn" style="display: none;">
+        Logout
+    </button>
+</nav>
+
+
+    </header>
+
+
+    <!-- MAIN PAGE LAYOUT -->
+    <main class="main-layout">
+
+        <!-- LEFT SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="profile-summary">
+                <div class="profile-avatar">U</div>
+                <h3 id="sidebarUsername">Welcome to UNITE</h3>
+                <p>Your community starts here.</p>
+            </div>
+
+            <div class="sidebar-links">
+                <a href="index.html" class="selected">⌂ Home</a>
+                <a href="#explore">◎ Explore</a>
+                <a href="#community">♧ Community</a>
+                <a href="profile.html">♙ My Profile</a>
+                <a href="notifications.html">
+                        ♢ Notifications
+                            <span id="sidebarNotificationCount" class="notification-badge" hidden>0</span>
+                </a>
+            </div>
+
+            <div class="sidebar-footer">
+                <p>UNITE</p>
+                <span>Connect. Share. Belong.</span>
+            </div>
+
+        </aside>
+
+
+        <!-- CENTRE FEED -->
+        <section class="feed">
+
+            <div class="welcome-section">
+                <p class="welcome-label">WELCOME TO UNITE</p>
+                <h1>Connect. Share. Belong.</h1>
+                <p>Discover people, share ideas and build meaningful connections.</p>
+            </div>
+
+
+            <!-- CREATE POST -->
+            
+
+<form id="createPostForm">
+
+    <textarea
+        id="postContent"
+        placeholder="What's on your mind?"
+        maxlength="5000"
+    ></textarea>
+
+    <div class="post-form-actions">
+
+        <label for="postImage" class="image-upload">
+            📷 Add Photo
+        </label>
+
+        <input
+            type="file"
+            id="postImage"
+            name="postImage"
+            accept="image/png, image/jpeg, image/webp, image/gif"
+            hidden
+        >
+
+        <button type="submit" class="post-btn">
+            Create Post
+        </button>
+
+    </div>
+
+    <div id="postImagePreviewContainer" hidden>
+        <img
+            id="postImagePreview"
+            src=""
+            alt="Selected post image preview"
+        >
+
+        <button type="button" id="removePostImage">
+            Remove Image
+        </button>
+    </div>
+
+</form>
+
+
+            <!-- FEED FILTERS -->
+            <div class="feed-heading">
+                <h2>Community Feed</h2>
+
+                <select id="feedFilter">
+                    <option value="latest">Latest Posts</option>
+                    <option value="popular">Popular Posts</option>
+                </select>
+            </div>
+
+
+            <!-- POSTS WILL APPEAR HERE -->
+            <div id="postsContainer">
+
+                <div class="empty-feed card">
+                    <div class="empty-icon">✦</div>
+                    <h3>Your community awaits!</h3>
+                    <p>Be the first to share something with the UNITE community.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RIGHT SIDEBAR -->
+        <aside class="right-sidebar" id="community">
+
+            <div class="card community-card">
+                <h3>About UNITE</h3>
+
+                <div class="community-symbol">U</div>
+
+                <h2>UNITE Community</h2>
+
+                <p>
+                    A place where people connect, share experiences
+                    and grow together.
+                </p>
+
+                <div class="community-stats">
+                    <div>
+                        <strong id="memberCount">0</strong>
+                        <span>Members</span>
+                    </div>
+
+                    <div>
+                        <strong id="postCount">0</strong>
+                        <span>Posts</span>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="card community-guidelines">
+                <h3>Community Guidelines</h3>
+
+                <p>✦ Respect everyone.</p>
+                <p>✦ Share positive ideas.</p>
+                <p>✦ Build meaningful connections.</p>
+                <p>✦ Keep our community welcoming.</p>
+            </div>
+
+
+            <div class="right-footer">
+                <p>© 2026 UNITE</p>
+                <span>Connect. Share. Belong.</span>
+            </div>
+
+        </aside>
+
+    </main>
+
+
+    <!-- JAVASCRIPT FILES -->
+    <script src="js/auth.js"></script>
+    <script src="js/posts.js"></script>
+    <script src="js/profile.js"></script>
+    <script src="js/interactions.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/notification-counter.js"></script>
+    <script src="js/message-counter.js"></script>
+</body>
+</html>
